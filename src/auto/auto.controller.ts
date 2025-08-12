@@ -8,8 +8,9 @@ export class AutoController {
   constructor(private readonly autoService: AutoService) {}
 
   @Post()
-  create(@Body() createAutoDto: CreateAutoDto) {
-    return this.autoService.create(createAutoDto);
+  create(@Body() body:any) {
+    return this.autoService.
+    create(body);
   }
 
   @Get()
